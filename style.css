@@ -1,0 +1,440 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Patrick+Hand&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background: #d9cbb9;
+    background-image:
+        radial-gradient(#b6a58e 0.7px, transparent 0.7px);
+    background-size: 12px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: 'Patrick Hand', cursive;
+    overflow: hidden;
+
+    color: #51483e;
+}
+
+/* NOTEBOOK */
+
+.book {
+    width: min(92vw, 460px);
+    height: min(88vh, 750px);
+    min-height: 520px;
+
+    position: relative;
+    perspective: 1500px;
+}
+
+/* INDIVIDUAL PAGES */
+
+.page {
+    position: absolute;
+    inset: 0;
+
+    background: #f8f0df;
+
+    background-image:
+        repeating-linear-gradient(
+            transparent,
+            transparent 29px,
+            #d9d0bf 30px
+        );
+
+    border-radius: 5px 13px 13px 5px;
+
+    box-shadow: 5px 8px 20px #6c584b55;
+
+    padding: 45px 35px 55px 42px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;
+
+    display: none;
+
+    transform-origin: left center;
+}
+
+.page::-webkit-scrollbar {
+    display: none;
+}
+
+.page.active {
+    display: flex;
+    flex-direction: column;
+
+    animation: appear .45s ease;
+}
+
+/* PAGE ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: rotateY(-12deg) translateX(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotateY(0) translateX(0);
+    }
+}
+
+/* NOTEBOOK MARGIN */
+
+.page::before {
+    content: "";
+
+    position: absolute;
+
+    left: 18px;
+    top: 0;
+    bottom: 0;
+
+    border-left: 1px solid #d7a9a0;
+
+    opacity: .6;
+
+    pointer-events: none;
+}
+
+/* HEADINGS */
+
+h1, h2, p {
+    font-weight: normal;
+}
+
+h1 {
+    font-family: 'Caveat';
+
+    font-size: clamp(36px, 9vw, 48px);
+
+    text-align: center;
+    line-height: 1.1;
+}
+
+h2 {
+    font-family: 'Caveat';
+
+    font-size: 31px;
+
+    margin-bottom: 14px;
+
+    color: #806b60;
+}
+
+/* PARAGRAPHS */
+
+p {
+    font-size: 19px;
+    line-height: 1.4;
+
+    margin: 7px 0;
+}
+
+.small {
+    font-size: 15px;
+    color: #978879;
+}
+
+/* CENTERED CONTENT */
+
+.center {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+/* COVER PAGE */
+
+.cover-title {
+    font-size: 46px;
+    margin: 20px 0;
+}
+
+.heart {
+    font-size: 65px;
+
+    color: #bd827f;
+
+    margin: 20px;
+
+    transform: rotate(-12deg);
+}
+
+/* DOODLES */
+
+.doodle {
+    position: absolute;
+
+    font-size: 30px;
+
+    color: #9b8073;
+
+    opacity: .8;
+
+    pointer-events: none;
+}
+
+.flower {
+    top: 15px;
+    right: 24px;
+
+    transform: rotate(15deg);
+}
+
+.star {
+    bottom: 75px;
+    left: 25px;
+}
+
+.corner {
+    bottom: 55px;
+    right: 22px;
+
+    font-size: 35px;
+}
+
+/* DECORATIVE DIVIDERS */
+
+.divider {
+    text-align: center;
+
+    color: #b38a7c;
+
+    font-size: 25px;
+
+    margin: 10px;
+}
+
+/* PAGE NUMBERS */
+
+.page-number {
+    position: absolute;
+
+    bottom: 15px;
+    right: 22px;
+
+    font-family: 'Caveat';
+
+    font-size: 18px;
+
+    color: #a39785;
+}
+
+/* NEXT PAGE BUTTON */
+
+.next {
+    position: absolute;
+
+    bottom: 13px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: transparent;
+    border: none;
+
+    font-family: 'Caveat';
+
+    font-size: 21px;
+
+    color: #9c7469;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+    padding: 8px 15px;
+}
+
+.next:hover {
+    color: #c47d78;
+
+    transform: translateX(-50%) scale(1.1);
+}
+
+/* THINGS I ASSOCIATE WITH YOU */
+
+.things {
+    text-align: center;
+
+    font-size: 24px;
+
+    line-height: 1.9;
+
+    margin-top: 5px;
+}
+
+/* WAVY UNDERLINE */
+
+.underline {
+    text-decoration: underline;
+
+    text-decoration-style: wavy;
+
+    text-decoration-color: #c99b8b;
+}
+
+/* SWEATER REVEAL BUTTON */
+
+.reveal-btn {
+    background: #e9d6c7;
+
+    border: 1px dashed #a98c7e;
+
+    border-radius: 30px;
+
+    padding: 10px 20px;
+
+    color: #765e54;
+
+    font-family: 'Caveat';
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+}
+
+.reveal-btn:hover {
+    background: #dfc4b2;
+}
+
+/* SWEATER REVEAL AREA */
+
+.sweater-area {
+    display: none;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    margin-top: 5px;
+
+    animation: appear .8s ease;
+}
+
+.sweater-area.show {
+    display: flex;
+}
+
+/* HAND-DRAWN SWEATER */
+
+.sweater-svg {
+    width: 175px;
+
+    max-width: 85%;
+
+    height: 175px;
+
+    overflow: visible;
+
+    filter: drop-shadow(2px 3px 1px #b9a38c);
+}
+
+.sweater-area p {
+    font-family: 'Caveat';
+
+    font-size: 23px;
+
+    line-height: 1.2;
+
+    color: #94746c;
+
+    margin: 4px 0;
+}
+
+.sweater-note {
+    font-size: 17px !important;
+}
+
+/* BOTTOM MESSAGE */
+
+.hint {
+    position: fixed;
+
+    bottom: 12px;
+
+    font-family: 'Caveat';
+
+    color: #75675c;
+
+    font-size: 17px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-height: 650px) {
+
+    .book {
+        height: 88vh;
+        min-height: 400px;
+    }
+
+    .page {
+        padding-top: 30px;
+        padding-bottom: 45px;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.35;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .sweater-svg {
+        width: 145px;
+        height: 145px;
+    }
+
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+
+    .book {
+        width: 94vw;
+        min-height: 480px;
+    }
+
+    .page {
+        padding: 38px 23px 50px 34px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .things {
+        font-size: 21px;
+    }
+
+    .cover-title {
+        font-size: 40px;
+    }
+
+}

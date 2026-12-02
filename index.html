@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Something For You ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="book" id="book">
+
+    <!-- COVER -->
+    <section class="page active center">
+        <span class="doodle flower">✿</span>
+
+        <p class="small">a little something,</p>
+
+        <h1 class="cover-title">
+            For my favourite<br>
+            Person ♡
+        </h1>
+
+        <div class="heart">♡</div>
+
+        <div class="divider">~ ✧ ~</div>
+
+        <p>
+            A tiny notebook,<br>
+            filled with little thoughts.
+        </p>
+
+        <p class="small">December 3rd</p>
+
+        <span class="doodle star">✧</span>
+        <span class="doodle corner">❀</span>
+
+        <button class="next" onclick="nextPage(event)">
+            Open me →
+        </button>
+    </section>
+
+
+    <!-- PAGE 1 -->
+    <section class="page">
+
+        <span class="doodle flower">✿</span>
+
+        <h2>Dear Chel,</h2>
+
+        <p>
+            So, apparently, December 3rd is
+            the day people give someone a
+            sweater because of a certain song.
+        </p>
+
+        <p>
+            And I thought about it.
+        </p>
+
+        <p>
+            I wanted to give you one too.
+            Something warm, something soft,
+            something that would remind you
+            of me whenever you wore it.
+        </p>
+
+        <p>But, well...</p>
+
+        <p class="underline">
+            I don't have a sweater.
+        </p>
+
+        <span class="doodle star">✧</span>
+        <span class="doodle corner">♡</span>
+
+        <span class="page-number">01</span>
+
+        <button class="next" onclick="nextPage(event)">
+            Turn the page →
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 2 -->
+    <section class="page">
+
+        <span class="doodle flower">♡</span>
+
+        <h2>A little thought...</h2>
+
+        <p>
+            You know, if I could, I'd probably
+            give you something that could
+            keep you warm whenever I'm not around.
+        </p>
+
+        <p>
+            Something you could wrap yourself
+            in on cold mornings.
+        </p>
+
+        <p>
+            Something you could wear while
+            doing absolutely nothing.
+        </p>
+
+        <p>
+            Something that feels like a
+            little hug.
+        </p>
+
+        <div class="divider">~ ❀ ~</div>
+
+        <p class="small" style="text-align:center">
+            Because you deserve every little things
+            that make you smile.
+        </p>
+
+        <span class="doodle star">✧</span>
+
+        <span class="page-number">02</span>
+
+        <button class="next" onclick="nextPage(event)">
+            Turn the page →
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 3 -->
+    <section class="page">
+
+        <span class="doodle flower">✿</span>
+
+        <h2>Things I associate with you</h2>
+
+        <div class="things">
+
+            ♡ &nbsp; The warmest hugs<br>
+            ✿ &nbsp; Flowers in spring<br>
+            ☕ &nbsp; A cup of something warm<br>
+            ✧ &nbsp; Plushies <br>
+            🐈 &nbsp; A cat
+
+        </div>
+
+        <div class="divider">~ ♡ ~</div>
+
+        <p style="text-align:center">
+            And somehow, all these little
+            things remind me of you.
+        </p>
+
+        <span class="doodle star">✧</span>
+
+        <span class="page-number">03</span>
+
+        <button class="next" onclick="nextPage(event)">
+            Turn the page →
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 4 -->
+    <section class="page">
+
+        <span class="doodle flower">♡</span>
+
+        <h2>If I could...</h2>
+
+        <p>
+            I'd pick the prettiest sweater
+            I could find.
+        </p>
+
+        <p>
+            I'd make sure it was soft enough
+            for you to fall asleep in.
+        </p>
+
+        <p>
+            And I'd probably smile like an
+            idiot watching you wear it.
+        </p>
+
+        <p>
+            Not because of the sweater itself,
+            but because I'd know that
+            something I gave you was keeping
+            you warm.
+        </p>
+
+        <span class="doodle star">✧</span>
+        <span class="doodle corner">❀</span>
+
+        <span class="page-number">04</span>
+
+        <button class="next" onclick="nextPage(event)">
+            One last page →
+        </button>
+
+    </section>
+
+
+    <!-- FINAL PAGE -->
+    <section class="page center">
+
+        <span class="doodle flower">✿</span>
+
+        <h2>One last thing...</h2>
+
+        <p>
+            I'm sorry I don't have a real
+            sweater to give you this year.
+        </p>
+
+        <p>
+            I wish I could hand you one,
+            but for now, this little notebook
+            is all I have.
+        </p>
+
+        <p>
+            So I made you something instead.
+        </p>
+
+        <p>
+            It might not be as warm as a
+            real sweater...
+        </p>
+
+        <p class="underline">
+            But I made it with love.
+        </p>
+
+        <button class="reveal-btn" onclick="revealSweater(event)">
+            There's one more thing... ♡
+        </button>
+
+
+        <!-- SWEATER REVEAL -->
+
+        <div class="sweater-area" id="sweater">
+
+            <svg class="sweater-svg"
+                 viewBox="0 0 220 230"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <path d="
+                M72 38
+                Q57 42 44 54
+                L12 91
+                Q7 97 13 104
+                L37 126
+                Q42 130 47 124
+                L61 109
+                L57 184
+                Q56 195 68 196
+                L153 196
+                Q165 195 163 184
+                L159 109
+                L174 125
+                Q179 130 185 124
+                L208 103
+                Q214 97 207 91
+                L176 54
+                Q163 42 148 38
+                Q137 51 110 52
+                Q83 51 72 38Z"
+                fill="#e5c5b3"
+                stroke="#776b61"
+                stroke-width="3"
+                stroke-linejoin="round"/>
+
+                <path d="
+                M72 38 Q80 70 110 68
+                Q140 70 148 38
+                Q138 54 110 55
+                Q82 54 72 38Z"
+                fill="none"
+                stroke="#776b61"
+                stroke-width="3"/>
+
+                <path d="M14 99 L37 120 M184 120 L207 99"
+                fill="none"
+                stroke="#776b61"
+                stroke-width="2"/>
+
+                <path d="M59 179 Q60 193 58 197
+                M163 179 Q162 193 164 197"
+                fill="none"
+                stroke="#776b61"
+                stroke-width="2"/>
+
+                <path d="M68 185 Q110 191 153 185
+                M70 190 Q110 196 151 190"
+                fill="none"
+                stroke="#a98c7d"
+                stroke-width="1.5"/>
+
+                <path d="M110 111
+                C94 91 74 109 110 139
+                C146 109 126 91 110 111Z"
+                fill="none"
+                stroke="#a76e72"
+                stroke-width="2.5"/>
+
+                <g stroke="#a98c7d" stroke-width="1.5">
+                    <path d="M76 145 l6 0 M88 145 l6 0
+                    M126 145 l6 0 M138 145 l6 0"/>
+                    <path d="M76 155 l6 0 M138 155 l6 0"/>
+                </g>
+
+            </svg>
+
+            <p>
+                A sweater, made just for you. ♡
+            </p>
+
+            <p class="sweater-note">
+                It may be imaginary,<br>
+                but the love isn't.
+            </p>
+
+            <p class="sweater-note">
+                I Love You ♡
+            </p>
+
+        </div>
+
+        <span class="page-number">05</span>
+
+    </section>
+
+</div>
+
+<div class="hint" id="hint">
+    made with love ♡
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
